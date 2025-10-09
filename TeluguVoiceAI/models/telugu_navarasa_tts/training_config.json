@@ -1,0 +1,18 @@
+{
+  "model_name": "telugu_navarasa_tts",
+  "model_type": "Tacotron2",
+  "target_language": "Telugu (te)",
+  "voice_type": "Male",
+  "epochs": 100,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "validation_split": 0.1,
+  "dataset": "processed_dataset (CSV)",
+  "emotion_support": true,
+  "use_pretrained": true,
+  "enable_augmentation": true,
+  "mixed_precision": true,
+  "early_stopping": true,
+  "save_checkpoints": true,
+  "tensorboard_logging": true
+}
